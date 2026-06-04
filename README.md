@@ -196,22 +196,31 @@ flutter run
 
 ---
 
-## 📸 Application Screenshots
+## 📸 Screenshots
 
-| Screen               | Preview                                   |
-| -------------------- | ----------------------------------------- |
-| Onboarding           | ![](screenshots/onboarding.png)           |
-| Login                | ![](screenshots/login.png)                |
-| Sign Up              | ![](screenshots/signup.png)               |
-| Home Dashboard       | ![](screenshots/home.png)                 |
-| Parcel Booking       | ![](screenshots/booking.png)              |
-| Payment Dashboard    | ![](screenshots/payment_dashboard.png)    |
-| Payment Confirmation | ![](screenshots/payment_confirmation.png) |
-| Payment Status       | ![](screenshots/payment_status.png)       |
-| Order Tracking       | ![](screenshots/tracking.png)             |
-| Delivery History     | ![](screenshots/history.png)              |
-| User Profile         | ![](screenshots/profile.png)              |
-| Admin Dashboard      | ![](screenshots/admin_dashboard.png)      |
+<p align="center">
+  <img src="screenshots/onboarding.png" width="220" alt="Onboarding Screen">
+  <img src="screenshots/login.png" width="220" alt="Login Screen">
+  <img src="screenshots/signup.png" width="220" alt="Signup Screen">
+</p>
+
+<p align="center">
+  <img src="screenshots/home.png" width="220" alt="Home Screen">
+  <img src="screenshots/booking.png" width="220" alt="Booking Screen">
+  <img src="screenshots/tracking.png" width="220" alt="Tracking Screen">
+</p>
+
+<p align="center">
+  <img src="screenshots/history.png" width="220" alt="Order History">
+  <img src="screenshots/profile.png" width="220" alt="Profile Screen">
+  <img src="screenshots/admin_dashboard.png" width="220" alt="Admin Dashboard">
+</p>
+
+<p align="center">
+  <img src="screenshots/payment_dashboard.png" width="220" alt="Payment Dashboard">
+  <img src="screenshots/payment_confirmation.png" width="220" alt="Payment Confirmation">
+  <img src="screenshots/payment_status.png" width="220" alt="Payment Status">
+</p>
 
 ---
 
