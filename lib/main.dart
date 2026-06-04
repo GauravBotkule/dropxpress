@@ -45,7 +45,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
       //home: Onboarding(),
-      home:   LogIn(),
+      home:   Onboarding(),
       debugShowCheckedModeBanner: false,
     );
   }
